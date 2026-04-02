@@ -283,13 +283,22 @@ export default function App() {
           <div className="hero-inner">
             <div className="hero-brand">
               <BrandAvatar3D size="hero" withFloat />
-              <p className="hero-brand-caption">Cumpas Dost · cumpasdost.com</p>
             </div>
-            <p className="hero-kicker">Web Developer · Digital Growth Specialist</p>
+            <p className="hero-kicker">
+              <span className="hero-kicker-name">Prince Kumar</span>
+              <span className="hero-kicker-role">
+                <a href={SITE_URL} target="_blank" rel="noopener noreferrer">
+                  Co-founder · Cumpas Dost · cumpasdost.com
+                </a>
+              </span>
+              <span className="hero-kicker-tagline">
+                Sharp web · Growth strategy · Launches that stick
+              </span>
+            </p>
             <h1 className="hero-title">High-performing digital experiences</h1>
             <p className="hero-lead">
-              I’m Prince Kumar — helping businesses build a strong online presence with modern design,
-              smooth motion, and conversion-focused strategy. I don’t just ship pages; I build{" "}
+              I help businesses build a strong online presence with modern design, smooth motion, and
+              conversion-focused strategy. I don’t just ship pages; I build{" "}
               <strong>experiences</strong> that earn trust, engagement, and sales.
             </p>
             <div className="hero-actions">

@@ -410,15 +410,6 @@
   text-align: center;
 }
 
-.hero-brand-caption {
-  margin: 1rem 0 0;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
 .hero-brand:hover .logo-3d__inner {
   transform: rotateY(8deg) rotateX(-4deg) scale(1.02) translateZ(10px);
   box-shadow:
@@ -605,12 +596,53 @@
 }
 
 .hero-kicker {
-  font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 1.25rem;
+  text-align: center;
+}
+
+.hero-kicker-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 4.2vw, 1.65rem);
   font-weight: 700;
-  letter-spacing: 0.2em;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.hero-kicker-role {
+  display: block;
+  max-width: 22rem;
+  line-height: 1.4;
+}
+
+.hero-kicker-role a {
+  color: var(--gold);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s var(--ease-out);
+}
+
+.hero-kicker-role a:hover {
+  border-bottom-color: rgba(154, 123, 79, 0.45);
+}
+
+.hero-kicker-tagline {
+  display: block;
+  max-width: 22rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold);
-  margin: 0 0 1.25rem;
+  line-height: 1.5;
 }
 
 .hero-kicker::after {
@@ -618,7 +650,7 @@
   display: block;
   width: 48px;
   height: 2px;
-  margin: 1rem auto 0;
+  margin: 0.85rem auto 0;
   background: linear-gradient(90deg, transparent, var(--gold), transparent);
   transform-origin: center;
   animation: line-grow 0.9s var(--ease-out) 0.5s both;
@@ -1475,11 +1507,6 @@
     transition-delay: 0.25s;
   }
 
-  /* Hero caption subtle life */
-  .hero-brand-caption {
-    animation: soft-pulse 3.2s ease-in-out infinite;
-  }
-
   /* Section titles: quick pop when scrolled into view */
   .section.is-visible .section-head {
     animation: head-pop 0.55s var(--ease-out) forwards;
@@ -1895,7 +1922,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hero-inner > *,
-  .hero-brand-caption,
   .section.is-visible .expertise-card,
   .section.is-visible .tryon-card,
   .section.is-visible .project-item,
